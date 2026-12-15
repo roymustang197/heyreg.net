@@ -1,5 +1,5 @@
 /* ============================================================
-   main.js — Shared logic for all pages
+   main.js - Shared logic for all pages
    Depends on: translations.js (must load first)
 
    Features:
@@ -7,7 +7,7 @@
      2. Active page highlight via data-page attribute on <body>
      3. Hamburger menu toggle (mobile)
      4. Submenu: hover on desktop, click/tap on mobile
-     5. Language switcher — persists across pages via localStorage
+     5. Language switcher - persists across pages via localStorage
      6. Smooth scroll for in-page anchor links (home page)
    ============================================================ */
 
@@ -17,7 +17,7 @@
   /* ============================================================
      DOM references
      ============================================================ */
-  /* Years of experience — increments on April 18 each year */
+  /* Years of experience - increments on April 18 each year */
   const yearsOfExperience = (function () {
     const date = (typeof siteConfig !== 'undefined' && siteConfig.foundingDate)
       ? new Date(siteConfig.foundingDate)
@@ -37,7 +37,7 @@
   const themeToggle = document.getElementById('theme-toggle');
 
   /* ============================================================
-     1. NAVBAR — solid background on scroll
+     1. NAVBAR - solid background on scroll
         Inner pages set data-navbar="solid" on <body> to force
         the solid state immediately (no transparent hero).
      ============================================================ */
@@ -68,12 +68,12 @@
 
 
   /* ============================================================
-     1b. SITE CONFIG — colors + contact/social links from config.js
+     1b. SITE CONFIG - colors + contact/social links from config.js
      ============================================================ */
   (function applyConfig() {
     if (typeof siteConfig === 'undefined') return;
 
-    /* Brand name / logo — navbar and footer */
+    /* Brand name / logo - navbar and footer */
     const b = siteConfig.brand;
     if (b) {
       const isImg = !!b.logo;
@@ -91,13 +91,13 @@
 
       document.querySelectorAll('.navbar__logo').forEach(el => {
         el.innerHTML = navHTML;
-        if (b.name) el.setAttribute('aria-label', b.name + ' — Home');
+        if (b.name) el.setAttribute('aria-label', b.name + ' Home');
       });
       document.querySelectorAll('.footer__brand').forEach(el => {
         el.innerHTML = footerHTML;
       });
 
-      /* Favicon — inject or update <link rel="icon"> in <head> */
+      /* Favicon - inject or update <link rel="icon"> in <head> */
       if (b.favicon) {
         let link = document.querySelector('link[rel="icon"]');
         if (!link) {
@@ -143,7 +143,7 @@
       else if (key === 'phone' && siteConfig.phoneDisplay) el.textContent = siteConfig.phoneDisplay;
     });
 
-    /* Apply images — sets background-image on placeholder divs, or src on <img> */
+    /* Apply images - sets background-image on placeholder divs, or src on <img> */
     Object.entries(siteConfig.images || {}).forEach(([key, src]) => {
       if (!src) return;
       document.querySelectorAll(`[data-config-img="${key}"]`).forEach(el => {
@@ -183,7 +183,7 @@
       }
     }
 
-    /* Contact form — recipients + hCaptcha */
+    /* Contact form - recipients + hCaptcha */
     const cf = siteConfig.contact;
     if (cf) {
       const form = document.getElementById('contact-form');
@@ -268,7 +268,7 @@
 
 
   /* ============================================================
-     3. SMOOTH SCROLLING — only for in-page anchor links
+     3. SMOOTH SCROLLING - only for in-page anchor links
         (Used on the home page; skipped for cross-page links)
      ============================================================ */
   document.querySelectorAll('a[href^="#"]').forEach(link => {
@@ -322,7 +322,7 @@
 
 
   /* ============================================================
-     5. SUBMENU — desktop hover (CSS) + mobile click (JS)
+     5. SUBMENU - desktop hover (CSS) + mobile click (JS)
         On mobile, tapping the Services link toggles the submenu
         instead of navigating away.
      ============================================================ */

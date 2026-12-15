@@ -6,8 +6,8 @@ permalink: /contact-form
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" data-i18n="page_desc_contact_form" content="Envíenos un mensaje — complete el formulario y le responderemos en 24 horas hábiles." />
-  <title data-i18n="page_title_contact_form">Enviar Mensaje — HeyReg</title>
+  <meta name="description" data-i18n="page_desc_contact_form" content="Envíenos un mensaje - complete el formulario y le responderemos en 24 horas hábiles." />
+  <title data-i18n="page_title_contact_form">Enviar Mensaje - HeyReg</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Newsreader:ital,wght@0,500;1,500&display=swap" rel="stylesheet" />
@@ -21,7 +21,7 @@ permalink: /contact-form
   <!-- ===== NAVBAR ===== -->
   <header class="navbar" id="navbar" role="banner">
     <div class="container navbar__inner">
-      <a href="/" class="navbar__logo" aria-label="HeyReg — Home"><span class="logo-accent">Hey</span>Reg</a>
+      <a href="/" class="navbar__logo" aria-label="HeyReg Home"><span class="logo-accent">Hey</span>Reg</a>
       <button class="navbar__hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
         <span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span>
       </button>
@@ -98,9 +98,9 @@ permalink: /contact-form
             method="POST"
             novalidate
           >
-            <!-- Formsubmit config — values set by main.js from config.js -->
+            <!-- Formsubmit config - values set by main.js from config.js -->
             <input type="hidden" name="_cc"       id="form-cc">
-            <input type="hidden" name="_subject"  value="Nueva consulta — HeyReg">
+            <input type="hidden" name="_subject"  value="Nueva consulta | HeyReg">
             <input type="hidden" name="_captcha"  value="false">
             <input type="hidden" name="_template" value="table">
             <!-- Honeypot: invisible to real users, bots fill it in -->
@@ -217,7 +217,7 @@ permalink: /contact-form
               ></textarea>
             </div>
 
-            <!-- hCaptcha — rendered by main.js when hcaptchaSiteKey is set in config.js -->
+            <!-- hCaptcha - rendered by main.js when hcaptchaSiteKey is set in config.js -->
             <div id="hcaptcha-container"></div>
             <p id="captcha-error" class="form-field-error" style="display:none" data-i18n="form_captcha_required">Por favor complete el captcha antes de enviar.</p>
 
@@ -273,7 +273,7 @@ permalink: /contact-form
   <script src="js/logo.js"></script>
   <script src="js/main.js"></script>
   <script>
-    /* Form validation — email format + hCaptcha check */
+    /* Form validation - email format + hCaptcha check */
     (function () {
       var form       = document.getElementById('contact-form');
       var emailInput = document.getElementById('field-email');
@@ -304,7 +304,7 @@ permalink: /contact-form
             ok = false;
           }
 
-          /* hCaptcha check — only when the widget is loaded */
+          /* hCaptcha check - only when the widget is loaded */
           if (typeof hcaptcha !== 'undefined') {
             if (!hcaptcha.getResponse()) {
               e.preventDefault();
@@ -319,7 +319,7 @@ permalink: /contact-form
     })();
   </script>
   <script>
-    /* Translate placeholder attributes — data-i18n only targets textContent,
+    /* Translate placeholder attributes - data-i18n only targets textContent,
        so placeholders need a separate pass after applyLanguage runs.        */
     (function () {
       function updatePlaceholders() {

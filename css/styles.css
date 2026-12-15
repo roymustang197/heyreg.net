@@ -1,5 +1,5 @@
 /* ============================================================
-   styles.css — Global styles shared across all pages.
+   styles.css - Global styles shared across all pages.
    All dimensions, colors, and spacing use CSS custom properties.
    ============================================================ */
 
@@ -11,10 +11,10 @@
   --color-navy:         #16213A;   /* Ink */
   --color-navy-dark:    #0D1524;   /* Ink Dark */
   --color-navy-light:   #475573;   /* Support */
-  --color-white:        #E9E2D2;   /* Cream — page background */
-  --color-gray-light:   #F5F1EA;   /* Off-cream — alternate sections */
-  --color-gray-mid:     #B7C0D3;   /* Sup·Lt — borders */
-  --color-gray-text:    #475573;   /* Support — secondary text */
+  --color-white:        #E9E2D2;   /* Cream - page background */
+  --color-gray-light:   #F5F1EA;   /* Off-cream - alternate sections */
+  --color-gray-mid:     #B7C0D3;   /* Sup·Lt - borders */
+  --color-gray-text:    #475573;   /* Support - secondary text */
   --color-teal:         #C29A3A;   /* Accent */
   --color-teal-dark:    #A07E2E;   /* Accent Dark */
   --color-teal-light:   #E2C77D;   /* Acc·Lt */
@@ -27,16 +27,16 @@
   --font-body:    'DM Sans', system-ui, sans-serif;
   --font-heading: 'Cormorant Garamond', Georgia, serif;
 
-  /* Type scale — matches design system */
-  --fs-xs:   0.6875rem;  /* 11px — caption/eyebrow */
+  /* Type scale - matches design system */
+  --fs-xs:   0.6875rem;  /* 11px - caption/eyebrow */
   --fs-sm:   0.875rem;   /* 14px */
-  --fs-base: 0.9375rem;  /* 15px — body */
-  --fs-md:   1.125rem;   /* 18px — lead */
-  --fs-lg:   1.375rem;   /* 22px — H4 card title */
-  --fs-xl:   1.75rem;    /* 28px — H3 subtitle */
-  --fs-2xl:  2.75rem;    /* 44px — H2 section */
-  --fs-3xl:  2.75rem;    /* 44px — aliases for section titles */
-  --fs-4xl:  4rem;       /* 64px — H1 display */
+  --fs-base: 0.9375rem;  /* 15px - body */
+  --fs-md:   1.125rem;   /* 18px - lead */
+  --fs-lg:   1.375rem;   /* 22px - H4 card title */
+  --fs-xl:   1.75rem;    /* 28px - H3 subtitle */
+  --fs-2xl:  2.75rem;    /* 44px - H2 section */
+  --fs-3xl:  2.75rem;    /* 44px - aliases for section titles */
+  --fs-4xl:  4rem;       /* 64px - H1 display */
 
   --space-xs:  0.5rem;
   --space-sm:  1rem;
@@ -71,7 +71,7 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
-  overflow-x: clip; /* prevent horizontal scroll on any viewport — clip doesn't break position:fixed */
+  overflow-x: clip; /* prevent horizontal scroll on any viewport - clip doesn't break position:fixed */
 }
 
 body {
@@ -260,7 +260,7 @@ button { font-family: var(--font-body); }
   color: var(--color-teal) !important;
 }
 
-/* Submenu wrapper — hidden by default */
+/* Submenu wrapper - hidden by default */
 .submenu {
   display: none;
   position: absolute;
@@ -367,7 +367,7 @@ button { font-family: var(--font-body); }
 .navbar__hamburger.open .hamburger-line:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
 /* ============================================================
-   PAGE HERO — small banner for inner pages
+   PAGE HERO - small banner for inner pages
    ============================================================ */
 .page-hero {
   background: linear-gradient(135deg, var(--color-navy-dark) 0%, var(--color-navy) 100%);
@@ -417,7 +417,7 @@ button { font-family: var(--font-body); }
 }
 
 /* ============================================================
-   HERO — full-screen (home page only)
+   HERO - full-screen (home page only)
    ============================================================ */
 .hero {
   position: relative;
@@ -577,7 +577,7 @@ button { font-family: var(--font-body); }
 }
 
 /* ============================================================
-   BRAND LOCKUP — About page story column
+   BRAND LOCKUP - About page story column
    ============================================================ */
 .story__brand-col {
   display: flex;
@@ -621,7 +621,7 @@ button { font-family: var(--font-body); }
 [data-theme="dark"] .brand-lockup__tagline { color: #94a3b8; }
 
 /* ============================================================
-   SERVICE CARDS — used on home, services overview, related
+   SERVICE CARDS - used on home, services overview, related
    ============================================================ */
 .services__grid {
   display: grid;
@@ -749,7 +749,7 @@ button { font-family: var(--font-body); }
 }
 
 /* ============================================================
-   ABOUT PREVIEW — home page
+   ABOUT PREVIEW - home page
    ============================================================ */
 .about-preview__inner {
   display: grid;
@@ -770,7 +770,7 @@ button { font-family: var(--font-body); }
 }
 
 /* ============================================================
-   CONTACT PREVIEW — home page
+   CONTACT PREVIEW - home page
    ============================================================ */
 .contact-preview {
   text-align: center;
@@ -786,7 +786,7 @@ button { font-family: var(--font-body); }
 }
 
 /* ============================================================
-   CONTACT CARDS — contact page
+   CONTACT CARDS - contact page
    ============================================================ */
 .contact__cards {
   display: grid;
@@ -833,7 +833,7 @@ button { font-family: var(--font-body); }
 }
 
 /* ============================================================
-   OFFICE INFO — contact page
+   OFFICE INFO - contact page
    ============================================================ */
 .office-info__grid {
   display: grid;
@@ -886,7 +886,7 @@ button { font-family: var(--font-body); }
 }
 
 /* ============================================================
-   ABOUT PAGE — Story section
+   ABOUT PAGE - Story section
    ============================================================ */
 .story__inner {
   display: grid;
@@ -1099,7 +1099,7 @@ button { font-family: var(--font-body); }
   line-height: 1.75;
 }
 
-/* Process / step timeline — flex rows of 4, last row centered */
+/* Process / step timeline - flex rows of 4, last row centered */
 .step-timeline {
   display: flex;
   flex-wrap: wrap;
@@ -1141,14 +1141,14 @@ button { font-family: var(--font-body); }
   line-height: 1.65;
 }
 
-/* Related services — 3-column grid of smaller cards */
+/* Related services - 3-column grid of smaller cards */
 .related-services__grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: var(--space-md);
 }
 
-/* Service CTA banner — full-width dark band */
+/* Service CTA banner - full-width dark band */
 .cta-banner {
   background: linear-gradient(135deg, var(--color-navy-dark) 0%, var(--color-navy) 100%);
   padding-block: var(--space-2xl);

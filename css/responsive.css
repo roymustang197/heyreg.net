@@ -1,11 +1,11 @@
 /* ============================================================
-   responsive.css — Breakpoints for tablet (≤768px) and mobile (≤480px).
-   Supplements styles.css — relies on the same CSS custom properties.
+   responsive.css - Breakpoints for tablet (≤768px) and mobile (≤480px).
+   Supplements styles.css - relies on the same CSS custom properties.
    ============================================================ */
 
 
 /* ============================================================
-   MEDIUM  (769px – 1023px) — tablets landscape, foldables unfolded
+   MEDIUM  (769px – 1023px) - tablets landscape, foldables unfolded
    At this width the desktop nav still fits; only layout grids need adjustment.
    ============================================================ */
 @media (min-width: 769px) and (max-width: 1023px) {

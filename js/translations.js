@@ -1,5 +1,5 @@
 /* ============================================================
-   translations.js — All user-facing text for EN and ES.
+   translations.js - All user-facing text for EN and ES.
    Organized by page / section for maintainability.
 
    HOW TO ADD A NEW LANGUAGE:
@@ -17,26 +17,26 @@ const translations = {
   en: {
 
     /* ---- Page titles & meta descriptions (for SEO) ---- */
-    page_title_home:         "HeyReg — Regulatory Affairs Consulting",
-    page_desc_home:          "HeyReg — Regulatory Affairs Consulting for Health, Wellness, and Medical Technology Products in Costa Rica.",
-    page_title_about:        "About Us — HeyReg",
-    page_desc_about:         "About HeyReg — our story, mission, vision, values, and team.",
-    page_title_services:     "Services — HeyReg",
-    page_desc_services:      "HeyReg Services — Regulatory Compliance, Health Registrations, Record Maintenance, Pre-qualifications, State Control, and more.",
-    page_title_contact:      "Contact — HeyReg",
-    page_desc_contact:       "Contact HeyReg — reach us by WhatsApp or email.",
-    page_title_contact_form: "Send a Message — HeyReg",
-    page_desc_contact_form:  "Send HeyReg a message — fill out the contact form and we'll reply within 24 business hours.",
-    page_title_privacy:      "Privacy Policy — HeyReg",
-    page_title_terms:        "Terms & Conditions — HeyReg",
-    page_title_rc:           "Regulatory Compliance — HeyReg",
-    page_title_hr:           "Health Registrations — HeyReg",
-    page_title_hrm:          "Health Record Maintenance — HeyReg",
-    page_title_pq:           "Pre-qualifications — HeyReg",
-    page_title_ce:           "State Control — HeyReg",
-    page_title_ros:          "Regulatory Operational Services — HeyReg",
-    page_title_rpa:          "Regulatory Automation — HeyReg",
-    page_title_st:           "Simple Translations — HeyReg",
+    page_title_home:         "HeyReg - Regulatory Affairs Consulting",
+    page_desc_home:          "HeyReg - Regulatory Affairs Consulting for Health, Wellness, and Medical Technology Products in Costa Rica.",
+    page_title_about:        "About Us - HeyReg",
+    page_desc_about:         "About HeyReg - our story, mission, vision, values, and team.",
+    page_title_services:     "Services - HeyReg",
+    page_desc_services:      "HeyReg Services - Regulatory Compliance, Health Registrations, Record Maintenance, Pre-qualifications, State Control, and more.",
+    page_title_contact:      "Contact - HeyReg",
+    page_desc_contact:       "Contact HeyReg - reach us by WhatsApp or email.",
+    page_title_contact_form: "Send a Message - HeyReg",
+    page_desc_contact_form:  "Send HeyReg a message - fill out the contact form and we'll reply within 24 business hours.",
+    page_title_privacy:      "Privacy Policy - HeyReg",
+    page_title_terms:        "Terms & Conditions - HeyReg",
+    page_title_rc:           "Regulatory Compliance - HeyReg",
+    page_title_hr:           "Health Registrations - HeyReg",
+    page_title_hrm:          "Health Record Maintenance - HeyReg",
+    page_title_pq:           "Pre-qualifications - HeyReg",
+    page_title_ce:           "State Control - HeyReg",
+    page_title_ros:          "Regulatory Operational Services - HeyReg",
+    page_title_rpa:          "Regulatory Automation - HeyReg",
+    page_title_st:           "Simple Translations - HeyReg",
 
     /* ---- Shared: Navbar ---- */
     nav_home:              "Home",
@@ -171,7 +171,7 @@ const translations = {
     about_mv_label:       "Our Direction",
     about_mv_title:       "Mission & Vision",
     about_mission_title:  "Mission",
-    about_mission_text:   "To make health registration a clear and precise process; so that medicines, medical devices, biologics, food products, supplements, and natural products reach those who need them — without delay or detours.",
+    about_mission_text:   "To make health registration a clear and precise process; so that medicines, medical devices, biologics, food products, supplements, and natural products reach those who need them - without delay or detours.",
     about_vision_title:   "Vision",
     about_vision_text:    "For every company seeking to operate in the health ecosystem of Costa Rica and Latin America to choose us first: for the precision of our work and the clarity with which we deliver it.",
 
@@ -637,7 +637,7 @@ const translations = {
     rpa_feat3: "Document management with reuse across products, so you never upload the same document twice.",
     rpa_feat4: "Certificates of Free Sale, Pharmaceutical Product, and Good Manufacturing Practices in a single module.",
     rpa_feat5: "Analytics dashboard with counts by pharmaceutical form, product type, manufacturer, holder, and distributor.",
-    rpa_feat6: "Multi-company support: a single user can manage several client organizations without separate accounts — ideal for consultants.",
+    rpa_feat6: "Multi-company support: a single user can manage several client organizations without separate accounts, ideal for consultants.",
     rpa_feat7: "Per-user roles and permissions (Read, Editor, Administrator) with an audit trail for every change.",
     rpa_feat8: "Two-factor verification (2FA) to protect access to your regulatory information.",
     rpa_related_label: "Related Services",
@@ -727,7 +727,7 @@ const translations = {
     contact_office_address:     "123 Regulatory Plaza, Suite 400\nMexico City, CDMX 06600\nMexico",
     contact_office_hours_title: "Business Hours",
     contact_office_hours:       "Monday – Friday: 9:00 AM – 6:00 PM\nSaturday: 10:00 AM – 2:00 PM\nSunday: Closed",
-    contact_map_label:          "Map — embed your Google Maps iframe here",
+    contact_map_label:          "Map: embed your Google Maps iframe here",
 
     /* ---- Privacy Policy page ---- */
     pp_hero_title:         "Privacy Policy",
@@ -790,26 +790,26 @@ const translations = {
   es: {
 
     /* ---- Page titles & meta descriptions (for SEO) ---- */
-    page_title_home:         "HeyReg — Consultoría en Asuntos Regulatorios",
-    page_desc_home:          "HeyReg — Consultoría en Asuntos Regulatorios para productos de salud, bienestar y tecnología médica en Costa Rica.",
-    page_title_about:        "Quiénes Somos — HeyReg",
-    page_desc_about:         "HeyReg — nuestra historia, misión, visión, valores y equipo.",
-    page_title_services:     "Servicios — HeyReg",
-    page_desc_services:      "Servicios de HeyReg — Cumplimiento Regulatorio, Inscripciones Sanitarias, Mantenimiento de Registros, Precalificaciones, Control Estatal y más.",
-    page_title_contact:      "Contacto — HeyReg",
-    page_desc_contact:       "Contáctenos en HeyReg — por WhatsApp o correo electrónico.",
-    page_title_contact_form: "Enviar Mensaje — HeyReg",
-    page_desc_contact_form:  "Envíenos un mensaje — complete el formulario y le responderemos en 24 horas hábiles.",
-    page_title_privacy:      "Política de Privacidad — HeyReg",
-    page_title_terms:        "Términos y Condiciones — HeyReg",
-    page_title_rc:           "Cumplimiento Regulatorio — HeyReg",
-    page_title_hr:           "Inscripciones Sanitarias — HeyReg",
-    page_title_hrm:          "Mantenimiento de Registros Sanitarios — HeyReg",
-    page_title_pq:           "Precalificaciones — HeyReg",
-    page_title_ce:           "Control Estatal — HeyReg",
-    page_title_ros:          "Servicios Operativos Regulatorios — HeyReg",
-    page_title_rpa:          "Automatización Regulatoria — HeyReg",
-    page_title_st:           "Traducciones Simples — HeyReg",
+    page_title_home:         "HeyReg - Consultoría en Asuntos Regulatorios",
+    page_desc_home:          "HeyReg - Consultoría en Asuntos Regulatorios para productos de salud, bienestar y tecnología médica en Costa Rica.",
+    page_title_about:        "Quiénes Somos - HeyReg",
+    page_desc_about:         "HeyReg - nuestra historia, misión, visión, valores y equipo.",
+    page_title_services:     "Servicios - HeyReg",
+    page_desc_services:      "Servicios de HeyReg - Cumplimiento Regulatorio, Inscripciones Sanitarias, Mantenimiento de Registros, Precalificaciones, Control Estatal y más.",
+    page_title_contact:      "Contacto - HeyReg",
+    page_desc_contact:       "Contáctenos en HeyReg - por WhatsApp o correo electrónico.",
+    page_title_contact_form: "Enviar Mensaje - HeyReg",
+    page_desc_contact_form:  "Envíenos un mensaje - complete el formulario y le responderemos en 24 horas hábiles.",
+    page_title_privacy:      "Política de Privacidad - HeyReg",
+    page_title_terms:        "Términos y Condiciones - HeyReg",
+    page_title_rc:           "Cumplimiento Regulatorio - HeyReg",
+    page_title_hr:           "Inscripciones Sanitarias - HeyReg",
+    page_title_hrm:          "Mantenimiento de Registros Sanitarios - HeyReg",
+    page_title_pq:           "Precalificaciones - HeyReg",
+    page_title_ce:           "Control Estatal - HeyReg",
+    page_title_ros:          "Servicios Operativos Regulatorios - HeyReg",
+    page_title_rpa:          "Automatización Regulatoria - HeyReg",
+    page_title_st:           "Traducciones Simples - HeyReg",
 
     /* ---- Shared: Navbar ---- */
     nav_home:              "Inicio",
@@ -1502,7 +1502,7 @@ const translations = {
     contact_office_address:     "123 Plaza Regulatoria, Suite 400\nCiudad de México, CDMX 06600\nMéxico",
     contact_office_hours_title: "Horario de Atención",
     contact_office_hours:       "Lunes – Viernes: 9:00 AM – 6:00 PM\nSábado: 10:00 AM – 2:00 PM\nDomingo: Cerrado",
-    contact_map_label:          "Mapa — inserte aquí su iframe de Google Maps",
+    contact_map_label:          "Mapa: inserte aquí su iframe de Google Maps",
 
     /* ---- Política de Privacidad ---- */
     pp_hero_title:         "Política de Privacidad",

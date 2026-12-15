@@ -1,4 +1,4 @@
-# HeyReg — Regulatory Consulting Website
+# HeyReg - Regulatory Consulting Website
 
 A fully static, bilingual (Spanish / English) multi-page regulatory consulting website. Built with HTML5, CSS3, and Vanilla JavaScript. Deployed on GitHub Pages with a custom domain at **heyreg.net**.
 
@@ -8,7 +8,7 @@ A fully static, bilingual (Spanish / English) multi-page regulatory consulting w
 
 Public-facing website for a regulatory consulting firm serving businesses in highly regulated industries. The site defaults to Spanish (`es`) and supports instant language switching to English (`en`) without a page reload. Language preference and dark/light theme are saved in `localStorage` and persist across all pages.
 
-The site uses **Jekyll** (active on GitHub Pages) with `permalink` front matter to serve clean URLs — no `.html` extension visible in the browser.
+The site uses **Jekyll** (active on GitHub Pages) with `permalink` front matter to serve clean URLs - no `.html` extension visible in the browser.
 
 ---
 
@@ -17,32 +17,32 @@ The site uses **Jekyll** (active on GitHub Pages) with `permalink` front matter 
 ```
 heyreg.net/
 │
-├── index.html                        Home — landing page with summary of all sections
-├── about.html                        About Us — full story, mission, vision, values, team
-├── contact.html                      Contact — WhatsApp/email cards + office info + map
-├── contact-form.html                 Contact Form — full inquiry form
+├── index.html                        Home - landing page with summary of all sections
+├── about.html                        About Us - full story, mission, vision, values, team
+├── contact.html                      Contact - WhatsApp/email cards + office info + map
+├── contact-form.html                 Contact Form - full inquiry form
 │
 ├── services/
-│   ├── index.html                    Services overview — all 4 services with full descriptions
+│   ├── index.html                    Services overview - all 4 services with full descriptions
 │   ├── regulatory-compliance.html    Detail: Regulatory Compliance
 │   ├── permits-and-licenses.html     Detail: Permits & Licenses
 │   ├── government-relations.html     Detail: Government Relations
 │   └── risk-assessment.html          Detail: Risk Assessment
 │
 ├── css/
-│   ├── styles.css                    Global styles — design tokens, all components, layout, dark mode
+│   ├── styles.css                    Global styles - design tokens, all components, layout, dark mode
 │   └── responsive.css                Breakpoints: medium (769–1023px), tablet (≤768px), mobile (≤480px)
 │
 ├── js/
-│   ├── config.js                     Site-wide config — brand, colors, contact info, images, team
-│   ├── main.js                       Shared logic — navbar, config injection, dark mode, language
+│   ├── config.js                     Site-wide config - brand, colors, contact info, images, team
+│   ├── main.js                       Shared logic - navbar, config injection, dark mode, language
 │   └── translations.js               All user-facing text in EN and ES, organized by page
 │
 ├── assets/
 │   └── images/
 │       └── .gitkeep                  Keeps the images/ folder tracked by git when empty
 │
-├── _config.yml                       Jekyll config — disables Liquid processing in HTML files
+├── _config.yml                       Jekyll config - disables Liquid processing in HTML files
 └── README.md                         This file
 ```
 
@@ -52,11 +52,11 @@ heyreg.net/
 
 | Layer      | Technology                                                          |
 |------------|---------------------------------------------------------------------|
-| Markup     | HTML5 — semantic elements (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`) |
-| Styles     | CSS3 — Custom Properties, Grid, Flexbox, `@media` queries, dark mode via `[data-theme="dark"]` |
-| Behaviour  | Vanilla JavaScript (ES6+, IIFE pattern — no frameworks)             |
-| Fonts      | Google Fonts — Inter (body), Playfair Display (headings)            |
-| Icons      | Inline SVG — zero external icon libraries                           |
+| Markup     | HTML5 - semantic elements (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`) |
+| Styles     | CSS3 - Custom Properties, Grid, Flexbox, `@media` queries, dark mode via `[data-theme="dark"]` |
+| Behaviour  | Vanilla JavaScript (ES6+, IIFE pattern - no frameworks)             |
+| Fonts      | Google Fonts - Inter (body), Playfair Display (headings)            |
+| Icons      | Inline SVG - zero external icon libraries                           |
 | Hosting    | GitHub Pages + Jekyll (for clean URL permalinks)                    |
 
 ---
@@ -83,15 +83,15 @@ All key site values are centralized in `config.js`. Edit this file to update:
 
 ## How to Run Locally
 
-### Option A — VS Code Live Server (simplest, no clean URLs)
+### Option A - VS Code Live Server (simplest, no clean URLs)
 
 1. Clone or download this repository.
 2. Open the folder in VS Code.
 3. Install the **Live Server** extension.
 4. Right-click `index.html` → **Open with Live Server**.
-5. Pages will have `.html` extensions locally — clean URLs only apply on GitHub Pages.
+5. Pages will have `.html` extensions locally - clean URLs only apply on GitHub Pages.
 
-### Option B — Jekyll (matches production exactly)
+### Option B - Jekyll (matches production exactly)
 
 1. Install Ruby and Jekyll: https://jekyllrb.com/docs/installation/
 2. From the repo root, run:
@@ -100,7 +100,7 @@ All key site values are centralized in `config.js`. Edit this file to update:
    # or, if no Gemfile:
    jekyll serve
    ```
-3. Visit `http://localhost:4000` — clean URLs work exactly as on the live site.
+3. Visit `http://localhost:4000` - clean URLs work exactly as on the live site.
 
 ---
 
@@ -121,29 +121,29 @@ All key site values are centralized in `config.js`. Edit this file to update:
 
 Follow these steps to add a fifth service (e.g. "Environmental Compliance"):
 
-**Step 1 — Create the HTML file**
+**Step 1 - Create the HTML file**
 
 Copy `services/regulatory-compliance.html` to `services/environmental-compliance.html`. Change:
 - The Jekyll front matter: `permalink: /services/environmental-compliance`
-- `<body data-page="ec" ...>` — pick a unique two-letter key
+- `<body data-page="ec" ...>` - pick a unique two-letter key
 - All `data-i18n` attributes to use a new prefix (e.g. `ec_*`)
 - The breadcrumb and page title
 - The related services cards (link to the other 4 services)
 
-**Step 2 — Add the navbar submenu entry (all pages)**
+**Step 2 - Add the navbar submenu entry (all pages)**
 
 In every HTML file, add a new `<li>` inside the `.submenu` of the Services nav item:
 ```html
 <li><a href="/services/environmental-compliance" data-nav="ec" data-i18n="nav_service_environmental">Environmental Compliance</a></li>
 ```
 
-**Step 3 — Add translations**
+**Step 3 - Add translations**
 
 In `translations.js`, add the new key in both `en` and `es` blocks:
 - Navbar: `nav_service_environmental`
 - All page-specific keys with the `ec_` prefix (overview, included items, process steps, etc.)
 
-**Step 4 — Link from other pages**
+**Step 4 - Link from other pages**
 
 Add a card linking to the new service on:
 - `index.html` (Services Preview section)
@@ -154,15 +154,15 @@ Add a card linking to the new service on:
 
 ## How to Add a New Language
 
-1. **translations.js** — Add a new top-level key (e.g. `"fr"`) inside the `translations` object. Copy every key from `"en"` and translate the values.
+1. **translations.js** - Add a new top-level key (e.g. `"fr"`) inside the `translations` object. Copy every key from `"en"` and translate the values.
 
-2. **All HTML files** — Add a new button inside `.navbar__lang` in every page:
+2. **All HTML files** - Add a new button inside `.navbar__lang` in every page:
    ```html
    <span class="lang-divider" aria-hidden="true">|</span>
    <button class="lang-btn" id="lang-fr" aria-pressed="false">FR</button>
    ```
 
-3. **main.js** — Wire the new button near the existing language buttons:
+3. **main.js** - Wire the new button near the existing language buttons:
    ```js
    const langBtnFr = document.getElementById('lang-fr');
    if (langBtnFr) langBtnFr.addEventListener('click', () => applyLanguage('fr'));
@@ -185,16 +185,16 @@ No JavaScript frameworks or CSS libraries are used.
 
 Most values are now set in `js/config.js`. Items still needing attention:
 
-- [ ] **Brand logo** — set `brand.logo` in `config.js` to an image path (e.g. `img/logo.svg`)
-- [ ] **Favicon** — set `brand.favicon` in `config.js` to an image path
-- [ ] **Team photos** — set `team[0].photo` and `team[1].photo` in `config.js`
-- [ ] **Section images** — set `images.homeAbout` and `images.aboutStory` in `config.js`
-- [ ] **Social links** — update `linkedin`, `instagram`, `facebook` in `config.js`
-- [ ] **Map** — replace the `.map-placeholder` `<div>` in `contact.html` with a real Google Maps `<iframe>`
-- [ ] **Office address** — update `contact_office_address` and `contact_office_hours` in `translations.js`
-- [ ] **Spanish copy** — review all `es` values in `translations.js` for accuracy
-- [ ] **English copy** — review all `en` values in `translations.js` for accuracy
-- [ ] **Meta descriptions** — update `<meta name="description">` in every HTML file
-- [ ] **Page titles** — update `<title>` in every HTML file
-- [ ] **Copyright year** — update `footer_copy` in `translations.js`
-- [ ] **Analytics** — add your Google Analytics or Plausible snippet before `</body>` in every HTML file
+- [ ] **Brand logo** - set `brand.logo` in `config.js` to an image path (e.g. `img/logo.svg`)
+- [ ] **Favicon** - set `brand.favicon` in `config.js` to an image path
+- [ ] **Team photos** - set `team[0].photo` and `team[1].photo` in `config.js`
+- [ ] **Section images** - set `images.homeAbout` and `images.aboutStory` in `config.js`
+- [ ] **Social links** - update `linkedin`, `instagram`, `facebook` in `config.js`
+- [ ] **Map** - replace the `.map-placeholder` `<div>` in `contact.html` with a real Google Maps `<iframe>`
+- [ ] **Office address** - update `contact_office_address` and `contact_office_hours` in `translations.js`
+- [ ] **Spanish copy** - review all `es` values in `translations.js` for accuracy
+- [ ] **English copy** - review all `en` values in `translations.js` for accuracy
+- [ ] **Meta descriptions** - update `<meta name="description">` in every HTML file
+- [ ] **Page titles** - update `<title>` in every HTML file
+- [ ] **Copyright year** - update `footer_copy` in `translations.js`
+- [ ] **Analytics** - add your Google Analytics or Plausible snippet before `</body>` in every HTML file

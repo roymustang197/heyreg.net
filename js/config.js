@@ -1,5 +1,5 @@
 /* ============================================================
-   config.js — Site-wide settings. Edit here; changes apply
+   config.js - Site-wide settings. Edit here; changes apply
    everywhere automatically via main.js.
    ============================================================ */
 const siteConfig = {
@@ -26,7 +26,7 @@ const siteConfig = {
   foundingDate: '2022-04-18',
 
   /* ---- Contact & social ---- */
-  whatsapp:     '50684671912',          // raw digits — used to build wa.me URLs
+  whatsapp:     '50684671912',          // raw digits - used to build wa.me URLs
   phoneDisplay: '+506 8467-1912',       // formatted number shown as text on contact page
   emailAddress: 'contact@heyreg.net',   // shown as text + used for mailto: links
   linkedin:     'https://www.linkedin.com/company/heyreg/',
@@ -38,13 +38,13 @@ const siteConfig = {
      to keep the default gradient placeholder.
      ----------------------------------------------------------------- */
   images: {
-    homeAbout:  '',   // Home page — right column of "About Us" preview section
-    aboutStory: '',   // About page — right column of "Our Story" section
+    homeAbout:  '',   // Home page - right column of "About Us" preview section
+    aboutStory: '',   // About page - right column of "Our Story" section
   },
 
   /* ---- Team members -------------------------------------------------
      showTeam: set to false to hide the entire team grid on the About page
-     name    : displayed on the team card (not translated — proper names)
+     name    : displayed on the team card (not translated - proper names)
      photo   : path to portrait photo, e.g. 'img/nicole.jpg' ('' = placeholder)
      linkedin: full LinkedIn profile URL ('' = icon hidden)
      role    : translations.js handles the bilingual role label
@@ -67,7 +67,7 @@ const siteConfig = {
   /* ---- Contact form -------------------------------------------------
      emailPrimary    : first recipient (the form is submitted to this address)
      emailCC         : second recipient (receives a carbon copy)
-     hcaptchaSiteKey : get a free key at hcaptcha.com — leave '' to skip captcha
+     hcaptchaSiteKey : get a free key at hcaptcha.com - leave '' to skip captcha
      ----------------------------------------------------------------- */
   contact: {
     emailPrimary:    'wzheng@heyreg.net',
@@ -78,14 +78,14 @@ const siteConfig = {
   /* ---- Color palette ---- */
 
     colors: {
-    main:            '#16213A',   // Ink — primary headings, navbar, buttons
-    mainDark:        '#0D1524',   // Ink Dark — footer, deep surfaces
-    mainLight:       '#475573',   // Support — lighter variant
-    secondary:       '#C29A3A',   // Accent — gold
-    secondaryDark:   '#A07E2E',   // Accent Dark — hover
-    secondaryLight:  '#E2C77D',   // Acc·Lt — tinted backgrounds
-    background:      '#E9E2D2',   // Cream — page background
-    text:            '#16213A',   // Ink — body text
+    main:            '#16213A',   // Ink - primary headings, navbar, buttons
+    mainDark:        '#0D1524',   // Ink Dark - footer, deep surfaces
+    mainLight:       '#475573',   // Support - lighter variant
+    secondary:       '#C29A3A',   // Accent - gold
+    secondaryDark:   '#A07E2E',   // Accent Dark - hover
+    secondaryLight:  '#E2C77D',   // Acc·Lt - tinted backgrounds
+    background:      '#E9E2D2',   // Cream - page background
+    text:            '#16213A',   // Ink - body text
 
     whatsapp:        '#25d366',
     whatsappDark:    '#1ebe5c',

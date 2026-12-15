@@ -1,9 +1,9 @@
 /* ============================================================
-   logo.js — HeyReg brand system · Heritage Serif option
+   logo.js - HeyReg brand system · Heritage Serif option
 
-   heyreg_wordmark(size)   — "Hey◆Reg" in Cormorant Garamond 600
-   heyreg_seal(size, opts) — circular seal SVG with "HR" monogram
-   heyreg_monogram(size)   — compact "HR." for favicons / avatars
+   heyreg_wordmark(size)   - "Hey◆Reg" in Cormorant Garamond 600
+   heyreg_seal(size, opts) - circular seal SVG with "HR" monogram
+   heyreg_monogram(size)   - compact "HR." for favicons / avatars
 
    All use currentColor for letterforms so they inherit whatever
    CSS color the parent sets. The accent diamond always uses
@@ -17,7 +17,7 @@
 function heyreg_wordmark(size) {
   size = size || 36;
   var d  = +(size * 0.085).toFixed(2);   /* diamond side length */
-  var gw = +(size * 0.45).toFixed(2);    /* gap column width — breathing room around diamond */
+  var gw = +(size * 0.45).toFixed(2);    /* gap column width - breathing room around diamond */
   var gh = +(size * 0.52).toFixed(2);    /* gap column height   */
   var fs = 'font-family:\'Cormorant Garamond\',Georgia,serif;font-size:' + size +
            'px;font-weight:600;letter-spacing:-0.045em;color:currentColor;font-style:normal';
@@ -97,7 +97,7 @@ function heyreg_seal(size, opts) {
 }
 
 /* ── Monogram ─────────────────────────────────────────────────
-   Compact "HR." — Cormorant Garamond 500 — for favicons / avatars.
+   Compact "HR." - Cormorant Garamond 500 - for favicons / avatars.
    ------------------------------------------------------------ */
 function heyreg_monogram(size) {
   size = size || 40;

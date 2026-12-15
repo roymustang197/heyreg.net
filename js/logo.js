@@ -60,7 +60,7 @@ function heyreg_seal(size, opts) {
     textEl = (
       '<defs>' +
         '<path id="' + id + 'T" d="M 12,50 A 38,38 0 0 1 88,50"/>' +
-        '<path id="' + id + 'B" d="M 8,50 A 42,42 0 0 0 92,50"/>' +
+        '<path id="' + id + 'B" d="M 10,50 A 40,40 0 0 0 90,50"/>' +
       '</defs>' +
       '<text fill="' + ring + '" font-family="\'DM Sans\',sans-serif" font-size="5" letter-spacing="2" font-weight="600">' +
         '<textPath href="#' + id + 'T" startOffset="50%" text-anchor="middle">' + topText + '</textPath>' +

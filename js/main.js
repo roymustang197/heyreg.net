@@ -428,4 +428,33 @@
     if (theme === 'dark') applyTheme('dark');
   })();
 
+
+  /* ============================================================
+     8. HEYREG HUB VIDEO (home page)
+        Shows a branded play button over the poster. Without
+        JavaScript the browser's own controls stay visible.
+     ============================================================ */
+  (function initHubVideo() {
+    const frame = document.getElementById('hub-video');
+    if (!frame) return;
+    const video  = frame.querySelector('video');
+    const button = frame.querySelector('.hub-video__play');
+
+    video.controls = false;
+    button.hidden = false;
+
+    function showPlayer() {
+      video.controls = true;
+      button.hidden = true;
+    }
+
+    video.addEventListener('play', showPlayer);
+    button.addEventListener('click', () => {
+      showPlayer();
+      video.focus({ preventScroll: true });
+      const started = video.play();
+      if (started) started.catch(() => {});   /* the native controls remain available */
+    });
+  })();
+
 })();

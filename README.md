@@ -39,8 +39,9 @@ heyreg.net/
 │   └── translations.js               All user-facing text in EN and ES, organized by page
 │
 ├── assets/
-│   └── images/
-│       └── .gitkeep                  Keeps the images/ folder tracked by git when empty
+│   ├── images/
+│   │   └── .gitkeep                  Keeps the images/ folder tracked by git when empty
+│   └── video/                        HeyReg Hub video (home page) and its poster image
 │
 ├── _config.yml                       Jekyll config - disables Liquid processing in HTML files
 └── README.md                         This file

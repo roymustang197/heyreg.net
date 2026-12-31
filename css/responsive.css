@@ -162,6 +162,11 @@
   /* ---- Services grid ---- */
   .services__grid { grid-template-columns: 1fr; }
 
+  /* ---- HeyReg Hub video: edge to edge, so the app is easier to see ---- */
+  .hub-video__frame     { margin-inline: calc(var(--space-sm) * -1); border-radius: 0; }
+  .hub-video__play-icon { width: 60px; height: 60px; }
+  .hub-video__actions   { margin-top: var(--space-lg); }
+
   /* ---- Why Us ---- */
   .why-us__grid { grid-template-columns: 1fr; }
 

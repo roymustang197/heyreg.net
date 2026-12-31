@@ -137,6 +137,12 @@ const translations = {
     home_svc8_title: "Simple Translations",
     home_svc8_desc:  "We provide support in the translation of technical documents from English to Spanish, ensuring clarity and consistency in the submitted documentation.",
 
+    home_hub_title:    "Your regulatory deadlines, under control",
+    home_hub_subtitle: "Discover the platform that brings together the registrations, documents, and expiration alerts of your entire portfolio.",
+    home_hub_play:     "Watch the video (1:43, in Spanish)",
+    home_hub_demo_btn: "Request Your Demo",
+    home_hub_more_btn: "Explore HeyReg Hub",
+
     home_why_label:    "Why Us",
     home_why_title:    "Why Choose HeyReg?",
     home_why_subtitle: "Experience, precision, and a bilingual team dedicated to your compliance success.",
@@ -909,6 +915,12 @@ const translations = {
     home_svc7_desc:  "HeyReg Hub centraliza el registro sanitario de sus productos y notifica automáticamente antes de cada vencimiento, para que su equipo nunca se vea sorprendido.",
     home_svc8_title: "Traducciones Simples",
     home_svc8_desc:  "Brindamos apoyo en la traducción de documentos técnicos del inglés al español, asegurando claridad y coherencia en la documentación presentada.",
+
+    home_hub_title:    "Sus vencimientos regulatorios, bajo control",
+    home_hub_subtitle: "Conozca la plataforma que reúne los registros, documentos y alertas de vencimiento de todo su portafolio.",
+    home_hub_play:     "Ver el video (1:43)",
+    home_hub_demo_btn: "Solicite su Demostración",
+    home_hub_more_btn: "Conocer HeyReg Hub",
 
     home_why_label:    "Por Qué Nosotros",
     home_why_title:    "¿Por Qué Elegir HeyReg?",
